@@ -127,11 +127,14 @@ p{text-wrap:pretty}
 .hero h1 .ink{font-size:clamp(3.4rem,15.5vw,8.4rem);line-height:1.05;white-space:nowrap;filter:drop-shadow(0 2px 12px rgba(25,38,30,.55));text-shadow:none}
 .hero h1 .y{font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.1}
 .hero p{font-size:1.55rem}
+/* Flores solo de la portada: más pequeñas, tenues y translúcidas */
+.hero .prado{opacity:.5;filter:saturate(.6)}
 
 /* ---------- Familia y padrinos ---------- */
 .fam{display:grid;gap:40px;margin-top:52px}
 .fam h3{color:var(--bosque);margin-bottom:8px}
 .fam p{font-size:1.45rem}
+.cruz{display:inline-block;width:.5em;height:.75em;margin-right:.35em;vertical-align:-.04em;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
 .completos{font-size:clamp(1.7rem,6.6vw,2.3rem);line-height:1.3}
 @media(min-width:680px){.fam{grid-template-columns:1fr 1fr}}
 
@@ -160,7 +163,7 @@ p{text-wrap:pretty}
 .lugar svg.ic{width:84px;height:84px;margin:0 auto 10px;fill:none;stroke:var(--bosque);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
 .js .lugar svg.ic path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s ease .3s}
 .js .lugar .in svg.ic path{stroke-dashoffset:0}
-.mapa{display:block;width:100%;height:320px;border:0;margin:26px 0 0;background:var(--bruma);border-radius:60px 10px 60px 10px;box-shadow:0 12px 36px rgba(44,59,48,.16)}
+.lugar .foto{margin-top:28px}
 
 /* ---------- Itinerario: enredadera ---------- */
 .vid{position:relative;max-width:760px;margin:60px auto 0;text-align:left}
@@ -244,7 +247,7 @@ footer{position:relative;--bg:var(--bosque);background:var(--bosque);color:#fff;
   <div class="hoja a"></div><div class="hoja b"></div>
   <div class="prado" data-alto="180"></div>
   <div class="in-c">
-    <div class="nm"><span class="ink" data-fit>Sebastian</span><span class="y">y</span><span class="ink" data-fit style="--d:.7s">María Guadalupe</span></div>
+    <div class="nm"><span class="ink" data-fit>Sebastian</span><span class="y">y</span><span class="ink" data-fit style="--d:.7s">Lupita</span></div>
     <button id="sello" aria-label="Abrir la invitación"></button>
     <p class="para" id="para">Toca el sello para abrir tu invitación</p>
   </div>
@@ -258,10 +261,10 @@ footer{position:relative;--bg:var(--bosque);background:var(--bosque);color:#fff;
   <div class="hero-bg"><i></i></div>
   <div class="hero-in">
     <p data-w style="--d:.9s">¡Nos casamos!</p>
-    <h1 aria-label="Sebastian y María Guadalupe"><span class="ink" data-fit style="--d:1.1s">Sebastian</span><span class="y rv" style="--d:2.3s">y</span><span class="ink" data-fit style="--d:2.1s">María Guadalupe</span></h1>
+    <h1 aria-label="Sebastian y Lupita"><span class="ink" data-fit style="--d:1.1s">Sebastian</span><span class="y rv" style="--d:2.3s">y</span><span class="ink" data-fit style="--d:2.1s">Lupita</span></h1>
     <p data-w style="--d:3.2s">Sábado 17 de abril de 2027</p>
   </div>
-  <div class="prado" data-alto="200"></div>
+  <div class="prado" data-alto="165" data-esc=".68"></div>
 </header>
 
 <!-- BIENVENIDA Y PADRES -->
@@ -274,9 +277,9 @@ footer{position:relative;--bg:var(--bosque);background:var(--bosque);color:#fff;
     <h2 class="gap2"><span class="ink">Nuestros padres</span></h2>
     <div class="fam">
       <div class="rv izq"><h3>Padres de la novia</h3><p>Aurelio González Estrella<br>Maricela Barrón Carapia</p></div>
-      <div class="rv der"><h3>Padres del novio</h3><p>José Fernando Vega Sánchez<br>Ma. Aurelia Reséndiz Chávez</p></div>
+      <div class="rv der"><h3>Padres del novio</h3><p><svg class="cruz" viewBox="0 0 12 18" role="img" aria-label="Finado"><path d="M6 1v16M1.5 6h9"/></svg>José Fernando Vega Sánchez<br>Ma. Aurelia Reséndiz Chávez</p></div>
     </div>
-    <figure class="foto"><div class="m"><img src="assets/2.jpg" alt="Sebastian y María Guadalupe"></div></figure>
+    <figure class="foto"><div class="m"><img src="assets/22.jpg" alt="Sebastian y María Guadalupe"></div></figure>
   </div>
 </section>
 
@@ -320,7 +323,7 @@ footer{position:relative;--bg:var(--bosque);background:var(--bosque);color:#fff;
         <h3>Parroquia de San José Obrero</h3>
         <p class="hora">12:00 p.m.</p>
       </div>
-      <iframe class="mapa rv" loading="lazy" allowfullscreen title="Mapa de la Parroquia de San José Obrero" src="https://maps.google.com/maps?q=Parroquia%20de%20San%20Jos%C3%A9%20Obrero%2C%20Lomas%20de%20San%20Juan%2C%20San%20Juan%20del%20R%C3%ADo%2C%20Qro.&z=16&hl=es&output=embed"></iframe>
+      <figure class="foto"><div class="m"><img src="assets/ceremonia.jpg" alt="Parroquia de San José Obrero" loading="lazy"></div></figure>
       <div class="btns rv"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/Ziv7fvhQWLqzhvVs6?g_st=iw"><i class="fa-solid fa-location-dot"></i> Abrir en Google Maps</a></div>
     </div>
     <figure class="foto"><div class="m"><img src="assets/4.jpg" alt="Sebastian y María Guadalupe" loading="lazy"></div></figure>
@@ -331,7 +334,7 @@ footer{position:relative;--bg:var(--bosque);background:var(--bosque);color:#fff;
         <h3>Hotel Hacienda Yexthó</h3>
         <p class="hora">3:00 p.m.</p>
       </div>
-      <iframe class="mapa rv" loading="lazy" allowfullscreen title="Mapa del Hotel Hacienda Yexthó" src="https://maps.google.com/maps?q=Hotel%20Hacienda%20Yexth%C3%B3%2C%20Tecozautla%2C%20Hidalgo&z=15&hl=es&output=embed"></iframe>
+      <figure class="foto"><div class="m"><img src="assets/recepcion.jpg" alt="Hotel Hacienda Yexthó" loading="lazy"></div></figure>
       <div class="btns rv"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/FsWfb1wef94r9VLF6?g_st=iw"><i class="fa-solid fa-location-dot"></i> Abrir en Google Maps</a></div>
     </div>
   </div>
@@ -395,7 +398,7 @@ footer{position:relative;--bg:var(--bosque);background:var(--bosque);color:#fff;
 <section class="sec bruma">
   <div class="lluvia" id="lluvia" aria-hidden="true"></div>
   <div class="wrap">
-    <h2><span class="ink">Lluvia de sobres</span></h2>
+    <h2><span class="ink">Mesa de regalos</span></h2>
     <p class="gap completos" data-w>Su presencia es nuestro mejor regalo.</p>
     <p class="gap" data-w>Si desean tener un detalle con nosotros, agradeceremos mucho sus muestras de cariño en nuestra lluvia de sobres el día del evento.</p>
   </div>
@@ -518,14 +521,14 @@ const VERDES=['#7f9a7c','#93ab8c','#6c8a6d','#a5b99b'];
 
 /* ---------- Prado que crece al pie de las secciones ---------- */
 function prado(el){
-  const w=el.clientWidth,h=+el.dataset.alto,n=Math.min(46,Math.round(w/19));if(!w)return;
+  const w=el.clientWidth,h=+el.dataset.alto,esc=+el.dataset.esc||1,n=Math.min(46,Math.round(w/19));if(!w)return;
   el._w=w;let s='';
   for(const i of Array.from({length:n},(_,i)=>i).sort(()=>Math.random()-.5)){
     const x=(i+R(.15,.85))/n*w,t=P(['cosmos','cosmos','margarita','peonia','tulipan','lavanda','lavanda','hojas']),H=h*R(.42,.95),b=R(-20,20),v=P(VERDES);
-    const c=t==='margarita'?P(['#ffffff','#f7e3a0','#f3c3cd']):P(PAST.slice(0,5)),r=t==='lavanda'?R(12,16):t==='tulipan'?R(12,17):R(14,24);
+    const c=t==='margarita'?P(['#ffffff','#f7e3a0','#f3c3cd']):P(PAST.slice(0,5)),r=esc*(t==='lavanda'?R(12,16):t==='tulipan'?R(12,17):R(14,24));
     let hs='';
-    for(const k of t==='hojas'?[.25,.4,.55,.7,.85,1]:[.3,.5]){const yy=h-H*k,xx=x+b*k*k;for(const d of [1,-1])if(t==='hojas'||Math.random()>.35)hs+=`<g transform="translate(${xx.toFixed(1)} ${yy.toFixed(1)}) rotate(${d>0?R(-50,-25):R(205,230)})"><g class="hj">${hojaSvg(t==='hojas'?R(13,20):R(18,30),v)}</g></g>`}
-    s+=`<g class="tallo" style="transform-origin:${x}px ${h}px;--t:${R(3.5,6.5)}s;--r:${-R(0,6)}s;--g:${R(0,1)}s"><path class="gp" pathLength="1" d="M${x} ${h+20}Q${x} ${h-H*.55} ${x+b} ${h-H}" stroke="${v}" stroke-width="2.2"/>${hs}${t==='hojas'?'':`<g transform="translate(${x+b} ${h-H}) rotate(${b*.8})"><g class="bl">${FLOR[t](c,r)}</g></g>`}</g>`;
+    for(const k of t==='hojas'?[.25,.4,.55,.7,.85,1]:[.3,.5]){const yy=h-H*k,xx=x+b*k*k;for(const d of [1,-1])if(t==='hojas'||Math.random()>.35)hs+=`<g transform="translate(${xx.toFixed(1)} ${yy.toFixed(1)}) rotate(${d>0?R(-50,-25):R(205,230)})"><g class="hj">${hojaSvg(esc*(t==='hojas'?R(13,20):R(18,30)),v)}</g></g>`}
+    s+=`<g class="tallo" style="transform-origin:${x}px ${h}px;--t:${R(3.5,6.5)}s;--r:${-R(0,6)}s;--g:${R(0,1)}s"><path class="gp" pathLength="1" d="M${x} ${h+20}Q${x} ${h-H*.55} ${x+b} ${h-H}" stroke="${v}" stroke-width="${2.2*esc}"/>${hs}${t==='hojas'?'':`<g transform="translate(${x+b} ${h-H}) rotate(${b*.8})"><g class="bl">${FLOR[t](c,r)}</g></g>`}</g>`;
   }
   el.innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${s}</svg>`;
 }
